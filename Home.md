@@ -10,9 +10,20 @@ Using the team_game_prior_next table, which included a team_id, current game's g
 
 ### Feature Evaluation 
 To evaluate the important of a feature, I used p-values and t-scores, difference with mean of response plots, and random forest variable importance. I also looked at all possible variable combinations via brute force. 
+According to the Random Forest Variable ranking, the starting pitcher pitches thrown 100 day rolling average difference is the most important feature.  
+*insert some plot*
+And while the random forest variable ranking only works with categorical features, we can take a closer look at the traveled before feature by looking at the confusion matrix:
+*insert plot*
+Another interesting plot is the BB/K
+*insert plot
 
 
 
 ## Model Building
+5 different sklearn Binary classification models were tested: Random Forest, K Nearest Neighbor, Ada-Boost, Gaussian Naive Bayes and Quadratic Discriminant Analysis.
+
+
 ## Model Evaluation
+The models were evaluated using a train/test split with a test size of 10%.
+*insert all 5 confusion matrices*
 
