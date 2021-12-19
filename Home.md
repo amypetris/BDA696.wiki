@@ -15,8 +15,10 @@ According to the Random Forest Variable ranking, the starting pitcher pitches th
 ![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/Screen%20Shot%202021-12-18%20at%2010.08.44%20PM.png)
 And while the random forest variable ranking only works with categorical features, we can take a closer look at the traveled before feature by looking at the confusion matrix:
 ![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/Screen%20Shot%202021-12-18%20at%2010.09.17%20PM.png)
+Looking at the Confusion Matrix, traveling prior to a game does looks to have a relationship with the response variable.
 Another interesting plot is the BB/K
 ![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/Screen%20Shot%202021-12-18%20at%2010.09.57%20PM.png)
+Looking at the distribution, it appears to have a a minor distinction between the two categorical response values. In the context of baseball, this minor distinction is quite substantial.
 
 
 
