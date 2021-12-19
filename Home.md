@@ -37,5 +37,15 @@ Confusion Matrix for each model:
 ![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/nb.png)
 ### Quadratic Discriminant Analysis:
 ![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/qda.png)
+| Model | Accuracy | Precision | Recall |
+| ----- | -------- | --------- | ------ |
+|Random Forest |0.567|0.567|0.994|
+|KNN|0.518|0.586|0.512|
+|AdaBoost|0.557|0.576|0.833|
+|Naive Bayes|0.565|0.574|0.899|
+|QDA|0.557|0.576|0.832|
+
+### Final Thoughts
+In terms of Recall, all but KNN were extremely susceptible to the false positive. For that reason, I would consider KNN to be the model with the most potential as well as being the most useful. 
 
 
