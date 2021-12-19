@@ -20,7 +20,7 @@ Another interesting plot is the BB/K
 ![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/Screen%20Shot%202021-12-18%20at%2010.09.57%20PM.png)
 Looking at the distribution, it appears to have a a minor distinction between the two categorical response values. In the context of baseball, this minor distinction is quite substantial.
 
-The Brute Force variable combinations did not provide me with any seemingly useful relationships, with many of the difference of mean with response plots showing no relationship, as such:
+The Brute Force variable combinations did not provide me with any seemingly useful relationships, with many of the difference of mean with response plots showing no relationship, as such is shown on this pop-out x ground-out plot:
 ![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/Screen%20Shot%202021-12-07%20at%2012.44.05%20PM.png)
 
 
