@@ -37,6 +37,8 @@ Confusion Matrix for each model:
 ![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/nb.png)
 ### Quadratic Discriminant Analysis:
 ![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/qda.png)
+
+### Model Scoring
 | Model | Accuracy | Precision | Recall |
 | ----- | -------- | --------- | ------ |
 |Random Forest |0.567|0.567|0.994|
