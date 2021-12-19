@@ -11,12 +11,12 @@ Using the team_game_prior_next table, which included a team_id, current game's g
 ### Feature Evaluation 
 To evaluate the important of a feature, I used p-values and t-scores, difference with mean of response plots, and random forest variable importance. I also looked at all possible variable combinations via brute force. 
 According to the Random Forest Variable ranking, the starting pitcher pitches thrown 100 day rolling average difference is the most important feature.  
-*insert some plot*
-![](wiki_plots/ab.png)
+![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/Screen%20Shot%202021-12-18%20at%2010.08.18%20PM.png)
+![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/Screen%20Shot%202021-12-18%20at%2010.08.44%20PM.png)
 And while the random forest variable ranking only works with categorical features, we can take a closer look at the traveled before feature by looking at the confusion matrix:
-*insert plot*
+![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/Screen%20Shot%202021-12-18%20at%2010.09.17%20PM.png)
 Another interesting plot is the BB/K
-*insert plot
+![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/Screen%20Shot%202021-12-18%20at%2010.09.57%20PM.png)
 
 
 
@@ -26,5 +26,16 @@ Another interesting plot is the BB/K
 
 ## Model Evaluation
 The models were evaluated using a train/test split with a test size of 10%.
-*insert all 5 confusion matrices*
+Confusion Matrix for each model:
+### Random Forest:
+![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/rf.png)
+### K Nearest Neighbor:
+![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/knn.png)
+### Ada-Boost:
+![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/ab.png)
+### Gaussian Naive Bayes:
+![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/nb.png)
+### Quadratic Discriminant Analysis:
+![](https://github.com/amypetris/BDA696/blob/654ada9cab7575919fb0d729dceb7e13356143be/wiki_plots/qda.png)
+
 
